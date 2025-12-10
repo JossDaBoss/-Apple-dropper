@@ -1,0 +1,55 @@
+{
+    "version": 1,
+    "name": "myinput",
+    "maps": [
+        {
+            "name": "game",
+            "id": "f6ec31ef-a26f-4c70-9d43-186951623925",
+            "actions": [
+                {
+                    "name": "mousemove",
+                    "type": "Value",
+                    "id": "e5b22fc3-722f-42ca-8cb8-a00ad6fe28b2",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "mouseclick",
+                    "type": "Button",
+                    "id": "8dad3a70-7ec5-4893-a2b0-331a02f155b7",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "440debd5-3adb-4283-94d3-0d1707b8c3cc",
+                    "path": "<Mouse>/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "mousemove",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "687d6408-c95f-4b79-af98-3aae52114e93",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "mouseclick",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
